@@ -5,22 +5,22 @@ from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
-from typing import List, Optional
+from typing import Optional
 from datetime import datetime, timezone
 
 from auth import hash_password, verify_password, create_token, get_current_user
 from models import (
-    RegisterRequest, LoginRequest, AuthResponse,
-    BrandProfileCreate, BrandProfile,
+    RegisterRequest, LoginRequest,
+    BrandProfileCreate,
     SocialAccountCreate, SocialAccount,
     CampaignCreate, Campaign,
-    PostCreate, Post, PostVariation, CaptionVariation,
+    PostCreate, Post, PostVariation,
     ScheduleCreate, Schedule,
     TextGenerationRequest, ImageGenerationRequest, VideoGenerationRequest,
     CampaignIdeationRequest,
     CompetitorCreate, Competitor,
     TeamMemberCreate, TeamMember,
-    Alert, BoostSuggestion, WeeklyReport,
+    WeeklyReport,
     new_id, utc_now,
 )
 import ai_service
